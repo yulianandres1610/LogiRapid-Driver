@@ -1,8 +1,23 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# LogiRapid 🚚
+
+Aplicación multiplataforma de entregas rápidas y seguras desarrollada con React Native.
+
+## 📱 Estado del Proyecto
+
+### ✅ Android - FUNCIONANDO
+- Proyecto compilado exitosamente
+- App ejecutándose en emulador
+- Tiempo de build: 7m 36s
+- Todas las dependencias instaladas
+
+### ⚠️ iOS - LISTO PARA COMPILAR
+- Código configurado al 100%
+- Ruby 3.4.7 instalado ✅
+- CocoaPods 1.16.2 instalado ✅
+- **Requiere:** Xcode completo (no solo Command Line Tools)
+- Una vez instalado Xcode: ejecutar `cd ios && pod install`
 
 # Getting Started
-
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
 ## Step 1: Start Metro
 
@@ -86,6 +101,66 @@ You've successfully run and modified your React Native App. :partying_face:
 
 If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
 
+# 📚 Documentación LogiRapid
+
+- **[README_SETUP.md](./README_SETUP.md)** - Guía completa de instalación y configuración
+- **[IOS_SETUP_GUIDE.md](./IOS_SETUP_GUIDE.md)** - Guía específica para iOS y Xcode
+
+## 🎨 Pantallas Implementadas
+
+### 1. Splash Screen ✅
+- Gradiente azul corporativo moderno
+- Animaciones suaves de entrada (fade-in + escala)
+- Logo "LR" estilizado
+- Transición automática (2.5s)
+- Ubicación: `src/screens/SplashScreen.tsx`
+
+### 2. Login Screen ✅
+- Header con gradiente
+- Inputs con efectos de focus
+- Botones con gradientes
+- Diseño responsive
+- Ubicación: `src/screens/LoginScreen.tsx`
+
+## 🏗️ Arquitectura
+
+```
+src/
+├── screens/           # Pantallas de la aplicación
+│   ├── SplashScreen.tsx
+│   └── LoginScreen.tsx
+├── navigation/        # Navegación
+│   └── AppNavigator.tsx
+└── components/        # Componentes (futuro)
+```
+
+## 🔧 Stack Tecnológico
+
+- **React Native:** 0.82.1
+- **React Navigation:** Stack Navigator
+- **React Native Reanimated:** Animaciones
+- **Linear Gradient:** Gradientes
+- **TypeScript:** Type safety
+
+## 🎨 Paleta de Colores
+
+- Primary: `#1E40AF` (Azul profundo)
+- Accent: `#3B82F6` (Azul brillante)
+- Background: `#F9FAFB` (Gris claro)
+
+## 🚀 Inicio Rápido
+
+### Android
+```bash
+npx react-native run-android
+```
+
+### iOS (Después de instalar Xcode)
+```bash
+cd ios && pod install && cd ..
+npx react-native run-ios
+```
+
 # Learn More
 
 To learn more about React Native, take a look at the following resources:
@@ -93,5 +168,8 @@ To learn more about React Native, take a look at the following resources:
 - [React Native Website](https://reactnative.dev) - learn more about React Native.
 - [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+---
+
+**LogiRapid** - Desarrollado con ❤️ usando React Native
+**Estado:** ✅ Android Funcionando | ⚠️ iOS Requiere Xcode
